@@ -16,7 +16,7 @@
             <thead>
                 <tr>
                     <th colspan="2">
-                        <h1 style="color: red;">Workshop #HTML-FORM</h1>
+                        <h1 style="color: rgb(0, 0, 0);">Workshop #HTML-FORM</h1>
                     </th>
                 </tr>
             </thead>
