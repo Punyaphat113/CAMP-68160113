@@ -3,8 +3,9 @@
 
 <head>
     <title>Workshop#HTML-FORM</title>
-    <link rel="stylesheet" href="assets/mystyle.css"/>
+    <link rel="stylesheet" href="assets/mystyle.css" />
 </head>
+
 <body>
     <form action="#" method="get">
         <table>
@@ -16,7 +17,7 @@
                 </tr>
             </thead>
             <tr>
-                <td>
+                <td class="col">
                     ชื่อ
                 </td>
                 <td>
