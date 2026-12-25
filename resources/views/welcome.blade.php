@@ -4,6 +4,38 @@
 <head>
     <title>Workshop#HTML-FORM</title>
     <link rel="stylesheet" href="assets/mystyle.css" />
+    <style>
+  body {
+    display: flex;
+    justify-content: center; /* จัดให้อยู่ตรงกลางแนวนอน */
+    align-items: center;     /* จัดให้อยู่ตรงกลางแนวตั้ง */
+    min-height: 100vh;       /* ความสูงเต็มหน้าจอ */
+    margin: 0;
+    font-family: sans-serif;
+  }
+
+  .container {
+    width: fit-content;      /* ขนาดกล่องพอดีกับเนื้อหา */
+    padding: 20px 40px;      /* ระยะห่างรอบๆ ฟอร์ม */
+  }
+
+  h1 {
+    margin-bottom: 24px;     /* ระยะห่างใต้หัวข้อ */
+  }
+
+  /* จัดระยะห่างแต่ละบรรทัดในตารางหรือฟอร์ม */
+  table td {
+    padding: 6px 12px 6px 0; /* เว้นระยะบน-ล่าง และด้านขวาของป้ายชื่อ */
+    vertical-align: top;     /* ให้ป้ายชื่อ "ที่อยู่" อยู่ด้านบนชิดกล่องข้อความ */
+  }
+
+  /* จัดระยะห่างปุ่ม Reset และ Submit */
+  input[type="reset"],
+  input[type="submit"] {
+    margin-top: 12px;
+    margin-right: 10px;
+  }
+</style>
 </head>
 
 <body>
